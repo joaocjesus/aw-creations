@@ -174,6 +174,10 @@ export function ContactForm() {
           placeholder="What are you working towards, and where would you like support?"
         />
       </div>
+      <p className="text-sm leading-relaxed text-black/60 dark:text-white/60">
+        Your details will be used to respond to your enquiry. Read the{' '}
+        <a href="/privacy-policy" className="underline underline-offset-4">Privacy policy</a>.
+      </p>
       {enquiryError && (
         <p role="alert" className="text-sm text-red-700 dark:text-red-300">
           {enquiryError}

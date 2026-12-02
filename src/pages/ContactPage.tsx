@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { LegalLinks } from '@/components/legal-links';
 import Cal, { getCalApi } from '@calcom/embed-react';
 import { House } from 'lucide-react';
 import { ContactForm } from '@/components/contact/contact-form';
@@ -304,6 +305,7 @@ export default function ContactPage() {
             >
               Instagram {instagram.handle}
             </a>
+            <LegalLinks />
             <span>© {new Date().getFullYear()}</span>
           </div>
         </div>
