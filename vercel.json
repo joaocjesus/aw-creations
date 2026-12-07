@@ -1,5 +1,9 @@
 {
   "rewrites": [
+    { "source": "/privacy-policy", "destination": "/" },
+    { "source": "/privacy-policy/", "destination": "/" },
+    { "source": "/terms-and-conditions", "destination": "/" },
+    { "source": "/terms-and-conditions/", "destination": "/" },
     {
       "source": "/contact",
       "destination": "/"

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { LegalLinks } from '@/components/legal-links';
 import { Mail } from 'lucide-react';
 import { ThemeToggle } from '@/components/theme/theme-toggle';
 import { buttonVariants } from '@/components/ui/button-variants';
@@ -485,6 +486,7 @@ export function EditorialTemplate() {
               <InstagramIcon size={16} />
               {instagram.handle}
             </a>
+            <LegalLinks />
             <span>© {new Date().getFullYear()}</span>
           </div>
         </div>
